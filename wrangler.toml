@@ -24,3 +24,4 @@ enabled = true
 
 [vars]
 DOMAIN_NAME = "rando.brine.dev"
+CHALK_URL = "https://chalk.brine.dev/hit"
